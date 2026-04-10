@@ -1,13 +1,21 @@
 
-ID Card Detector Project (OpenCV)
+# ID Card Detector Project
 
-Steps to Run:
-1. Install Python and VS Code.
-2. Install libraries:
-   pip install opencv-python numpy
-3. Download this file into the same folder:
-   haarcascade_frontalface_default.xml
-   (Search on Google: haarcascade_frontalface_default.xml github opencv)
-4. Run:
-   python id_card_detector.py
-Press ESC to close the camera window.
+This project is a computer vision-based system that detects and verifies ID cards.
+
+## Features
+- ID card detection
+- Face detection
+- Real-time processing
+
+## Tech Stack
+- Python
+- OpenCV
+- Machine Learning
+
+## How to Run
+1. Install required libraries
+2. Run main.py
+
+## Author
+Manish Prabhat
